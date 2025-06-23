@@ -1,5 +1,105 @@
 # Spletna aplikacija
 
+## Prijava (Login)
+
+#### Namen implementacije
+
+Prijava omogoča uporabnikom varen dostop do aplikacije, njenih funkcij in podatkov.
+
+#### Način implementacije
+
+Obrazec v komponenti `Login.jsx` pošlje uporabniško ime in geslo s POST zahtevo /api/user/login.  
+Strežnik preveri ustreznost podatkov s podatki v MongoDB. Če so podatki pravilni, vrne JWT žeton z ID uporabnika, s katerim uporabnik lahko dostopa do drugih strani.
+
+#### Način uporabe
+
+Uporabnik izbere možnost **Login** v stranskem meniju. Nato vnese uporabniško ime, geslo in klikne na gumb **Login**.  
+Če je prijava uspešna, je uporabnik samodejno preusmerjen na domačo stran aplikacije.
+
+## Registracija (Register)
+
+#### Namen implementacije
+
+Registracija omogoča varno vzpostavitev uporabniškega računa, ki mu omogoča uporabo aplikacije.
+
+#### Način implementacije
+
+Obrazec v komponenti `Register.jsx` pošlje vnesene podatke na pot `POST /api/users/register`.  
+Strežnik preveri uporabniško ime, e-poštni naslov, in ustvari novega uporabnika. Podatke shrani v podatkovni bazi.  
+Če je registracija uspešna, strežnik uporabniku vrne odgovor o uspehu.
+
+#### Način uporabe
+
+Uporabnik v stranskem meniju izbere možnost **Register**, izpolni zahtevana polja za registracijo in jo potrdi z gumbom **Register**.  
+Po registraciji sistem uporabnika preusmeri na stran za prijavo.
+
+## Dodajanje/Brisanje postaje
+
+#### Namen implementacije
+
+Namen je uporabniku omogočiti, da na zemljevid doda novo postajo oziroma nujno službo (policijska postaja, bolnišnica ali gasilski dom). Dodana postaja se prikaže na zemljevidu in se ob simulaciji nesreče upošteva pri izračunu poti, če je najbližja izbrani točki dogodka. Uporabnik lahko postajo tudi shrani ali izbriše.
+
+#### Način implementacije
+
+Uporabnik najprej izbere tip postaje, ki jo želi dodati. Nato s klikom na zemljevid določi lokacijo postaje. Ta se shrani v **useState** in je začasno prikazana v komponenti stanja (state), brez shranjevanja v podatkovno bazo.  
+Če uporabnik klikne na že dodano začasno postajo, se prikaže možnost, da jo s klikom na gumb trajno shrani v podatkovno bazo. Obstoječe postaje lahko uporabnik tudi izbriše. Ob tem
+
+#### Način uporabe
+
+Uporabnik izbere želeni tip postaje, klikne na zemljevid za določitev lokacije in začasno doda postajo. Če želi postajo shraniti, klikne nanjo in potrdi s klikom na gumb za shranjevanje v bazo.
+
+## Dodajanje nesreče
+
+#### Namen implementacije
+
+Uporabniku omogočiti, da na zemljevidu doda lokacijo nesreče ali izrednega dogodka (prometna nesreča, kriminalno dejanje, požar, nujna medicinska pomoč). S tem sproži simulacijo poti do najbližje ustrezne službe.
+
+#### Način implementacije
+
+Nesreča se doda na zemljevid in shrani v lokalni **state** aplikacije (npr. z uporabo useState).
+Nato se pošlje zahtevek na OpenStreetMaps (API), ki kot odgovor pošlje posamezne lokacije, ki označujejo pot.
+
+#### Način uporabe
+
+Uporabnik izbere tip nesreče, klikne na želeno lokacijo na zemljevidu in sproži simulacijo. Če želi dogodek trajno shraniti, klikne gumb za shranjevanje simulacije, s čimer se nesreča skupaj s simulacijo shrani v podatkovno zbirko.
+
+## Shranjevanje simulacije
+
+#### Namen implementacije
+
+Uporabniku omogočiti, da trajno shrani podatke o ustvarjeni simulaciji v podatkovno bazo, da lahko kasneje pregleda potek, analizira podatke ali ustvari poročilo.
+
+#### Način implementacije
+
+Uporabnik po ustvarjeni simulaciji klikne na gumb **SHRANI**, ki se nahaja v levem spodnjem delu aplikacije. Pri tem se na strežnik pošljejo podatki  
+Ob kliku se v podatkovno bazo shranijo naslednji podatki:
+
+- Podatki o nesreči (lokacija in tip nesreče)
+- Pot simulacije (array s koordinatami poti, kjer so longitude in latitude povezani v pare)
+- Osnovni podatki o simulaciji (ime simulacije, tip nesreče, vrsta nujne službe, čas ustvarjanja simulacije)
+
+#### Način uporabe
+
+Uporabnik po zaključku simulacije klikne gumb **SHRANI**, s čimer zagotovi, da so podatki shranjeni v bazi in dostopni za kasnejši vpogled ali izdelavo poročila.
+
+## Urejanje profila
+
+#### Namen implementacije
+
+Omogočiti uporabniku, da spremeni svoje osnovne podatke (uporabniško ime, e-poštni naslov, geslo), s čimer lahko posodobi svoje podatke za prijavo in personalizacijo profila.
+
+#### Način implementacije
+
+Uporabnik lahko spremeni:
+
+- **Uporabniško ime (username)**: ob spremembi vnese novo ime in klikne kljukico za potrditev ali križec za preklic spremembe.
+- **E-poštni naslov (email)**: deluje enako kot sprememba uporabniškega imena – potrdi z kljukico ali prekliče s križcem.
+- **Geslo (password)**: uporabnik najprej vnese trenutno geslo. Nato mora vnesti novo geslo dvakrat (za potrditev enakosti). Šele nato lahko spremembo potrdi.
+
+#### Način uporabe
+
+Uporabnik na profilni strani izbere, kateri podatek želi spremeniti. Po vnosu podatka potrdi s kljukico ali spremembo zavrne s križcem. Pri spremembi gesla mora vpisati trenutno geslo in novo geslo dvakrat ter nato potrditi spremembo.
+
 ## Prdlaganje optimalne postaje
 
 #### Namen implementacije
