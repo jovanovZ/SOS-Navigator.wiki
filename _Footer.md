@@ -1,6 +1,6 @@
-## Ključni primeri uporabe
+# Ključni primeri uporabe
 
-### 1. Prijava in registracija
+## 1. Prijava in registracija
 
 **Kaj uporabnik želi narediti:**  
 Uporabnik želi ustvariti račun ali se prijaviti v aplikacijo.
@@ -17,7 +17,7 @@ Uporabnik je preusmerjen na domačo stran aplikacije ob uspešni prijavi ali reg
 
 ---
 
-### 2. Dodajanje nesreče (ustvarjanje simulacije)
+## 2. Dodajanje nesreče (ustvarjanje simulacije)
 
 **Kaj uporabnik želi narediti:**  
 Uporabnik želi na zemljevidu označiti lokacijo nesreče ali dogodka (prometna nesreča, kriminalno dejanje, nujna zdravstvena oskrba, požar) in videti pot do najbližje ustrezne službe.
@@ -31,7 +31,7 @@ Na zemljevidu se izriše pot in prikaže čas do prihoda najbližje nujne služb
 
 ---
 
-### 3. Shranjevanje simulacij
+## 3. Shranjevanje simulacij
 
 **Kaj uporabnik želi narediti:**  
 Uporabnik želi shraniti ustvarjeno simulacijo.
@@ -47,7 +47,7 @@ Simulacija je shranjena v bazi, uporabnik ima na voljo poročilo v PDF obliki.
 
 ---
 
-### 4. Urejanje profila
+## 4. Urejanje profila
 
 **Kaj uporabnik želi narediti:**  
 Uporabnik želi spremeniti svoje osebne podatke (ime, e-mail, geslo, profilno sliko).
@@ -62,7 +62,7 @@ Osebni podatki uporabnika so uspešno posodobljeni.
 
 ---
 
-### 5. Ustvarjanje simulacije za infrastrukturne načrtovalce
+## 5. Ustvarjanje simulacije za infrastrukturne načrtovalce
 
 **Kaj uporabnik želi narediti:**  
 Uporabnik želi ustvariti simulacijo za pomoč pri načrtovanju lokacije nove postaje.
@@ -71,7 +71,7 @@ Uporabnik želi ustvariti simulacijo za pomoč pri načrtovanju lokacije nove po
 1. Uporabnik izbere tip dogodka.  
 2. Klikne na točko na zemljevidu.  
 3. Določi radij območja za iskanje lokacije postaje.  
-4. Sistem samodejno generira predloge lokacij in jih prikaže na zemljevidu.
+4. Sistem samodejno generira lokacije postaj in postaje prikaže na zemljevidu.
 
 **Rezultat:**  
 Na zemljevidu so prikazane optimalne lokacije novih postaj glede na izbrano območje.
