@@ -66,7 +66,7 @@ REACT_APP_IP=http://localhost:3002
 
 ### Backend
 
-V mapi /backend zaženite
+V mapi `/backend` zaženite
 
 ```bash
 npm start
@@ -76,7 +76,7 @@ Privzet naslov za strežnik je http://localhost:3002
 
 ### Frontend
 
-V mapi /frontend zaženite
+V mapi `/frontend` zaženite
 
 ```bash
 npm start
