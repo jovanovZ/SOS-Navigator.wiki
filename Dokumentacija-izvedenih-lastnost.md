@@ -48,9 +48,7 @@ Omogočiti avtomatizirano generiranje podatkov za potrebe testiranja, razvoja al
 Uporabniški vmesnik omogoča vnos števila entitet ter morebitnih dodatnih nastavitev. Ob kliku na gumb za generiranje aplikacija izvede več korakov:
 
 1. Pridobi potrebne ID-je za povezane entitete prek API GET klicev (npr. /api/xxx/randomId).
-
 2. Na podlagi teh podatkov in naključno generiranih vrednosti sestavi telo zahteve (JSON).
-
 3. Pošlje POST zahtevek na ustrezno pot (npr. /api/xxx/create) za shranjevanje entitete v podatkovno bazo.
 
 V primeru uspeha aplikacija prikaže obvestilo o uspešnem generiranju, v nasprotnem primeru obvesti o napaki.
