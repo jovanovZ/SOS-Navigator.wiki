@@ -35,6 +35,8 @@ Strežnik preveri uporabniško ime, e-poštni naslov, in ustvari novega uporabni
 Uporabnik v stranskem meniju izbere možnost **Register**, izpolni zahtevana polja za registracijo in jo potrdi z gumbom **Register**.  
 Po registraciji sistem uporabnika preusmeri na stran za prijavo.
 
+---
+
 ## Dodajanje/Brisanje postaje
 
 ### Namen implementacije
@@ -50,6 +52,8 @@ Uporabnik najprej izbere tip postaje, ki jo želi dodati. Nato s klikom na zemlj
 
 Uporabnik izbere želeni tip postaje, klikne na zemljevid za določitev lokacije in začasno doda postajo. Če želi postajo shraniti, klikne nanjo in potrdi s klikom na gumb za shranjevanje v bazo.
 
+---
+
 ## Dodajanje nesreče
 
 ### Namen implementacije
@@ -64,6 +68,8 @@ Nato se pošlje zahtevek na OpenStreetMaps (API), ki kot odgovor pošlje posamez
 ### Način uporabe
 
 Uporabnik izbere tip nesreče, klikne na želeno lokacijo na zemljevidu in sproži simulacijo. Če želi dogodek trajno shraniti, klikne gumb za shranjevanje simulacije, s čimer se nesreča skupaj s simulacijo shrani v podatkovno zbirko.
+
+---
 
 ## Shranjevanje simulacije
 
@@ -84,23 +90,27 @@ Ob kliku se v podatkovno bazo shranijo naslednji podatki:
 
 Uporabnik po zaključku simulacije klikne gumb **SHRANI**, s čimer zagotovi, da so podatki shranjeni v bazi in dostopni za kasnejši vpogled ali izdelavo poročila.
 
+---
+
 ## Urejanje profila
 
 ### Namen implementacije
 
-Omogočiti uporabniku, da spremeni svoje osnovne podatke (uporabniško ime, e-poštni naslov, geslo), s čimer lahko posodobi svoje podatke za prijavo in personalizacijo profila.
+Namen te funkcionalnosti je omogočiti uporabniku, da spremeni svoje osnovne podatke, kot so uporabniško ime, e-poštni naslov, geslo in profilna slika.
 
 ### Način implementacije
 
-Uporabnik lahko spremeni:
+Uporabnik lahko ureja različne podatke na naslednje načine:
 
-- **Uporabniško ime (username)**: ob spremembi vnese novo ime in klikne kljukico za potrditev ali križec za preklic spremembe.
-- **E-poštni naslov (email)**: deluje enako kot sprememba uporabniškega imena – potrdi z kljukico ali prekliče s križcem.
-- **Geslo (password)**: uporabnik najprej vnese trenutno geslo. Nato mora vnesti novo geslo dvakrat (za potrditev enakosti). Šele nato lahko spremembo potrdi.
+- Profilna slika: Ko uporabnik izbere novo sliko, se ta naloži v oblak, ki ustvari javni URL slike. Ta URL se vrne uporabniku, ki ga nato pošlje strežniku, kjer se URL shrani v podatkovno bazo.
+- Uporabniško ime in e-poštni naslov: Ob spremembi se na strežnik pošlje zahtevek, ki vključuje nove podatke in JWT žeton. Strežnik na podlagi žetona preveri avtorizacijo uporabnika in v primeru uspešne validacije podatke posodobi v bazi.
+- Geslo: Uporabnik najprej vnese trenutno geslo, nato pa novo geslo, ki ga mora zaradi varnosti vnesti dvakrat. Primerjava obeh vnosov novega gesla se izvede na strani odjemalca, pri čemer je pošiljanje obrazca na strežnik omogočeno šele, ko se vnosa ujemata. Obrazec skupaj z JWT žetonom prejme strežnik, ki z uporabo middleware preveri avtorizacijo. Če so podatki pravilni, strežnik spremembo potrdi in pošlje odgovor o uspešni posodobitvi.
 
 ### Način uporabe
 
-Uporabnik na profilni strani izbere, kateri podatek želi spremeniti. Po vnosu podatka potrdi s kljukico ali spremembo zavrne s križcem. Pri spremembi gesla mora vpisati trenutno geslo in novo geslo dvakrat ter nato potrditi spremembo.
+Uporabnik na profilni strani izbere podatek, ki ga želi spremeniti. Po vnosu nove vrednosti spremembo potrdi s klikom na kljukico ali jo prekliče s klikom na križec. Če spreminja geslo, mora najprej vnesti trenutno geslo in nato dvakrat enako novo geslo ter potrditi spremembo, da se ta izvede.
+
+---
 
 ## Statistični prikaz podatkov
 
@@ -123,6 +133,8 @@ Uporabnik dostopa do statističnega prikaza preko spletne aplikacije v zavihku S
 - tabeli s številom odzivov po postajah,
 - stolpčnem grafikonu, kjer so prikazane razlike med tipi enot,
 - krožnem grafikonu (pie chart) za pregled deležev po tipu enote
+
+---
 
 ## Prdlaganje optimalne postaje
 
@@ -159,6 +171,8 @@ Ob kliku na gumb "SUBMIT" sistem samodejno:
 
 Sistem tako omogoča dinamično in podatkovno podprto načrtovanje infrastrukture glede na dejanske razmere. Uporabniku se na zemljevidu prikažejo predlagane nove postaje, ki jih lahko uporabi za obdrži ali pa ob kliku na njih izbriše.
 
+---
+
 # Kotlin namizna aplikacija
 
 ## Generiranje podatkov
@@ -180,6 +194,8 @@ V primeru uspeha aplikacija prikaže obvestilo o uspešnem generiranju, v naspro
 ### Način uporabe
 
 Uporabnik izbere opcijo "Generate" v meniju. V obrazec vnese število entitet ter dodatne nastavitve, nato klikne gumb "Generate". Aplikacija samodejno izvede vse zahtevane operacije v ozadju. Na koncu se uporabniku prikaže potrditveno sporočilo ali sporočilo o napaki.
+
+---
 
 ## Pridobivanje podatkov (screpanje)
 
@@ -208,6 +224,8 @@ Uporabnik vmesniku izbere tip podatkov, ki jih želi scrapati (npr. policijske p
 | Policijske postaje | [https://www.policija.si/o-slovenski-policiji/organiziranost/policijske-uprave…](https://www.policija.si/o-slovenski-policiji/organiziranost/policijske-uprave…)                                                                                                                   |
 | Gasilske postaje   | [http://zspg112.si/gasilske-enote/](http://zspg112.si/gasilske-enote/)                                                                                                                                                                                                             |
 | Bolnišnice         | [https://www.gov.uk/government/publications/slovenia-list-of-medical-facilities/list-of-medical-facilities-and-practitioners-in-slovenia](https://www.gov.uk/government/publications/slovenia-list-of-medical-facilities/list-of-medical-facilities-and-practitioners-in-slovenia) |
+
+---
 
 ## Pregled in urejanje podatkov
 
