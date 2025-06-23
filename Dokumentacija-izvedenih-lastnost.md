@@ -16,6 +16,8 @@ Strežnik preveri ustreznost podatkov s podatki v MongoDB. Če so podatki pravil
 Uporabnik izbere možnost **Login** v stranskem meniju. Nato vnese uporabniško ime, geslo in klikne na gumb **Login**.  
 Če je prijava uspešna, je uporabnik samodejno preusmerjen na domačo stran aplikacije.
 
+---
+
 ## Registracija (Register)
 
 ### Namen implementacije
