@@ -41,16 +41,16 @@ Po registraciji sistem uporabnika preusmeri na stran za prijavo.
 
 ### Namen implementacije
 
-Namen je uporabniku omogočiti, da na zemljevid doda novo postajo oziroma nujno službo (policijska postaja, bolnišnica ali gasilski dom). Dodana postaja se prikaže na zemljevidu in se ob simulaciji nesreče upošteva pri izračunu poti, če je najbližja izbrani točki dogodka. Uporabnik lahko postajo tudi shrani ali izbriše.
+Namen te funkcionalnosti je omogočiti uporabniku, da na zemljevid doda novo postajo oziroma nujno službo (na primer policijsko postajo, bolnišnico ali gasilski dom), ki se prikaže na zemljevidu in se upošteva pri izračunu poti ob simulaciji nesreče, če je najbližja kraju dogodka. Poleg tega ima uporabnik možnost, da postajo trajno shrani ali jo po potrebi izbriše.
 
 ### Način implementacije
 
-Uporabnik najprej izbere tip postaje, ki jo želi dodati. Nato s klikom na zemljevid določi lokacijo postaje. Ta se shrani v **useState** in je začasno prikazana v komponenti stanja (state), brez shranjevanja v podatkovno bazo.  
-Če uporabnik klikne na že dodano začasno postajo, se prikaže možnost, da jo s klikom na gumb trajno shrani v podatkovno bazo. Obstoječe postaje lahko uporabnik tudi izbriše. Ob tem
+Uporabnik najprej izbere tip postaje, ki jo želi dodati, nato pa z klikom na zemljevid določi njeno lokacijo. Postaja se ob tem shrani v useState in se začasno prikaže na zemljevidu, pri čemer se še ne zapiše v podatkovno bazo.
+Če uporabnik klikne na že dodano začasno postajo, se mu prikaže možnost, da jo s klikom na gumb trajno shrani v bazo. V primeru, da želi postajo izbrisati, lahko to stori s klikom na gumb za izbris. Ob takih akcijah se strežniku pošlje zahtevek (na primer `POST /api/station/create` ali `DELETE /api/station/delete`), ki vsebuje podatke o postaji in JWT žeton, s katerim strežnik preveri avtorizacijo uporabnika.
 
 ### Način uporabe
 
-Uporabnik izbere želeni tip postaje, klikne na zemljevid za določitev lokacije in začasno doda postajo. Če želi postajo shraniti, klikne nanjo in potrdi s klikom na gumb za shranjevanje v bazo.
+Uporabnik najprej izbere tip postaje, nato klikne na zemljevid, da določi lokacijo in začasno doda postajo. Če želi postajo trajno shraniti, klikne nanjo in potrdi s klikom na gumb za shranjevanje v bazo. Če pa želi postajo odstraniti, klikne ustrezno možnost za izbris
 
 ---
 
@@ -58,16 +58,16 @@ Uporabnik izbere želeni tip postaje, klikne na zemljevid za določitev lokacije
 
 ### Namen implementacije
 
-Uporabniku omogočiti, da na zemljevidu doda lokacijo nesreče ali izrednega dogodka (prometna nesreča, kriminalno dejanje, požar, nujna medicinska pomoč). S tem sproži simulacijo poti do najbližje ustrezne službe.
+Namen funkcionalnosti je omogočiti uporabniku, da na zemljevidu označi lokacijo nesreče ali izrednega dogodka (na primer prometne nesreče, kriminalnega dejanja, požara ali nujne medicinske pomoči), s čimer sproži simulacijo poti do najbližje ustrezne službe.
 
 ### Način implementacije
 
-Nesreča se doda na zemljevid in shrani v lokalni **state** aplikacije (npr. z uporabo useState).
-Nato se pošlje zahtevek na OpenStreetMaps (API), ki kot odgovor pošlje posamezne lokacije, ki označujejo pot.
+Ko uporabnik na zemljevid doda nesrečo, se ta shrani v lokalni _state_ aplikacije (na primer s pomočjo `useState`). Nato aplikacija pošlje zahtevek na OpenStreetMaps API, ki kot odgovor vrne podatke o lokacijah posameznih točk poti. Te točke med seboj povežemo z uporabo knjižnic v React aplikaciji, da se prikaže simulirana pot od kraja nesreče do najbližje službe.
+.
 
 ### Način uporabe
 
-Uporabnik izbere tip nesreče, klikne na želeno lokacijo na zemljevidu in sproži simulacijo. Če želi dogodek trajno shraniti, klikne gumb za shranjevanje simulacije, s čimer se nesreča skupaj s simulacijo shrani v podatkovno zbirko.
+Uporabnik najprej izbere tip nesreče in nato klikne na izbrano lokacijo na zemljevidu, s čimer sproži simulacijo poti. Če želi, da se dogodek trajno shrani, klikne gumb za shranjevanje simulacije, zaradi česar se nesreča skupaj s simulacijo zabeleži v podatkovni zbirki.
 
 ---
 
@@ -75,20 +75,20 @@ Uporabnik izbere tip nesreče, klikne na želeno lokacijo na zemljevidu in spro�
 
 ### Namen implementacije
 
-Uporabniku omogočiti, da trajno shrani podatke o ustvarjeni simulaciji v podatkovno bazo, da lahko kasneje pregleda potek, analizira podatke ali ustvari poročilo.
+Namen funkcionalnosti je omogočiti uporabniku, da trajno shrani podatke o ustvarjeni simulaciji v podatkovno bazo, kar mu omogoča, da si podatke kasneje ogleda ali iz njih izdela poročilo.
 
 ### Način implementacije
 
-Uporabnik po ustvarjeni simulaciji klikne na gumb **SHRANI**, ki se nahaja v levem spodnjem delu aplikacije. Pri tem se na strežnik pošljejo podatki  
-Ob kliku se v podatkovno bazo shranijo naslednji podatki:
+Ko uporabnik zaključi simulacijo, klikne na gumb SHRANI. Ob tem se na strežnik pošljejo podatki o simulaciji skupaj z JWT žetonom.
+V podatkovno bazo se shranijo:
 
-- Podatki o nesreči (lokacija in tip nesreče)
-- Pot simulacije (array s koordinatami poti, kjer so longitude in latitude povezani v pare)
-- Osnovni podatki o simulaciji (ime simulacije, tip nesreče, vrsta nujne službe, čas ustvarjanja simulacije)
+- Podatki o nesreči, kot sta lokacija in tip nesreče,
+- Pot simulacije v obliki arraya, ki vsebuje povezane pare koordinat (longitude, latitude),
+- Ter osnovni podatki o simulaciji, med katere spadajo ime simulacije, tip nesreče, vrsta nujne službe in čas, ko je bila simulacija ustvarjena.
 
 ### Način uporabe
 
-Uporabnik po zaključku simulacije klikne gumb **SHRANI**, s čimer zagotovi, da so podatki shranjeni v bazi in dostopni za kasnejši vpogled ali izdelavo poročila.
+Ko uporabnik zaključi ustvarjanje simulacije, klikne na gumb "SHRANI", s čimer zagotovi, da se vsi podatki o simulaciji trajno shranijo v podatkovno bazo in so mu na voljo za kasnejši vpogled ali izdelavo poročila.
 
 ---
 
