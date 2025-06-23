@@ -1,5 +1,3 @@
-# Ključni primeri uporabe
-
 ## 1. Prijava in registracija
 
 **Kaj uporabnik želi narediti:**  
