@@ -1,77 +1,43 @@
-# Ključni primeri uporabe
+# SOS-Navigator
 
-## 1. Prijava in registracija
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/2379f929-a707-43d4-82d0-b19b27604a0b" alt="SOS-Navigator" width="300"/>
+</p>
 
-**Kaj uporabnik želi narediti:**  
-Uporabnik želi ustvariti račun ali se prijaviti v aplikacijo.
+<p align="center"><strong>SOS-Navigator</strong> je bil razvit v okviru študija <strong>Računalništva in informatike</strong> na <strong>Fakulteti za elektrotehniko, računalništvo in informatiko</strong>. Ta Wiki predstavlja osrednje mesto za dokumentacijo projekta.</p>
 
-**Koraki izvedbe:**  
-1. Uporabnik odpre aplikacijo *SOS-Navigator*.  
-2. Izbere možnost **Prijava** (Login) ali **Registracija** (Register).  
-3. Ob registraciji vnese uporabniško ime, e-mail in geslo.  
-   Ob prijavi vnese uporabniško ime in geslo.  
-4. Potrdi prijavo ali registracijo.
 
-**Rezultat:**  
-Uporabnik je preusmerjen na domačo stran aplikacije ob uspešni prijavi ali registraciji.
+<h2 align="center">Splošno o projektu</h2>
 
----
+**SOS-Navigator** je aplikacija, ki pomaga infrastrukturnim inženirjem pri analizi odzivnosti reševalnih služb ter optimizaciji postavitve novih postaj.
 
-## 2. Dodajanje nesreče (ustvarjanje simulacije)
+Projekt združuje znanje iz naslednjih predmetov:
+- Spletno programiranje
+- Sistemska administracija
+- Principi programskih jezikov
+- Prevajanje programskih jezikov
 
-**Kaj uporabnik želi narediti:**  
-Uporabnik želi na zemljevidu označiti lokacijo nesreče ali dogodka (prometna nesreča, kriminalno dejanje, nujna zdravstvena oskrba, požar) in videti pot do najbližje ustrezne službe.
+Glavne implementirane funkcionalnosti:
+- Zajem podatkov o reševalnih postajah iz več virov (scraping)
+- Geolokacija in grafična vizualizacija na interaktivnem zemljevidu
+- CI/CD proces z uporabo Dockerja in GitHub Actions
+- Namizna aplikacija za urejanje in generiranje testnih podatkov
 
-**Koraki izvedbe:**  
-1. Uporabnik izbere tip nesreče.  
-2. Klikne na točko na zemljevidu.
+<h2 align="center">Naša skupina</h2>
 
-**Rezultat:**  
-Na zemljevidu se izriše pot in prikaže čas do prihoda najbližje nujne službe (policija, gasilci, bolnica).
+**Mentor:** Božidar Potočnik  
+**Ime skupine:** hashBros  
+**Vodja skupine:** Zdravko Jovanov
 
----
+| Član | Kontakt |
+|------|---------|
+| Zdravko Jovanov | zdravko.jovanov@student.um.si |
+| Martin Kobal    | martin.kobal@student.um.si |
+| Miha Brunec     | miha.brunec@student.um.si |
 
-## 3. Shranjevanje simulacij
+<h2 align="center">Dodatne informacije</h2>
 
-**Kaj uporabnik želi narediti:**  
-Uporabnik želi shraniti ustvarjeno simulacijo.
-
-**Koraki izvedbe:**  
-1. Po ustvaritvi simulacije se v levem spodnjem kotu prikažejo podatki o simulaciji (čas do dogodka, lokacija postaje in dogodka, tip nesreče).  
-2. Uporabnik klikne gumb **SHRANI**.  
-3. Simulacija se shrani v podatkovno bazo.  
-4. Uporabnik lahko prenese poročilo o simulaciji v obliki PDF.
-
-**Rezultat:**  
-Simulacija je shranjena v bazi, uporabnik ima na voljo poročilo v PDF obliki.
-
----
-
-## 4. Urejanje profila
-
-**Kaj uporabnik želi narediti:**  
-Uporabnik želi spremeniti svoje osebne podatke (ime, e-mail, geslo, profilno sliko).
-
-**Koraki izvedbe:**  
-1. Uporabnik odpre profilno stran.  
-2. Izbere podatke, ki jih želi spremeniti.  
-3. Vnese nove podatke in potrdi spremembe.
-
-**Rezultat:**  
-Osebni podatki uporabnika so uspešno posodobljeni.
-
----
-
-## 5. Ustvarjanje simulacije za infrastrukturne načrtovalce
-
-**Kaj uporabnik želi narediti:**  
-Uporabnik želi ustvariti simulacijo za pomoč pri načrtovanju lokacije nove postaje.
-
-**Koraki izvedbe:**  
-1. Uporabnik izbere tip dogodka.  
-2. Klikne na točko na zemljevidu.  
-3. Določi radij območja za iskanje lokacije postaje.  
-4. Sistem samodejno generira lokacije postaj in postaje prikaže na zemljevidu.
-
-**Rezultat:**  
-Na zemljevidu so prikazane optimalne lokacije novih postaj glede na izbrano območje.
+- [Projektne specifikacije](https://github.com/jovanovZ/SOS-Navigator/wiki/Projektne-Specifikacije)
+- [Navodila za namestitev in prijavo v sistem](https://github.com/jovanovZ/SOS-Navigator/wiki/Navodila-za-namestitev-in-prijavo-v-sistem)
+- [Ključni primeri uporabe](https://github.com/jovanovZ/SOS-Navigator/wiki/Klju%C4%8Dni-primeri-uporabe)
+- [Dokumentacija izvedenih lastnosti](https://github.com/jovanovZ/SOS-Navigator/wiki/Dokumentacija-izvedenih-lastnost)
