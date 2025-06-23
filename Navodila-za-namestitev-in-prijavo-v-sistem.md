@@ -1,4 +1,4 @@
-# 🚑 Namestitev in Prijava v SOS-Navigator
+#  Namestitev in Prijava v SOS-Navigator
 
 ## 1. Zahteve
 
