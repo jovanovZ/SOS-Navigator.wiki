@@ -50,7 +50,7 @@ Uporabnik najprej izbere tip postaje, ki jo želi dodati, nato pa z klikom na ze
 
 ### Način uporabe
 
-Uporabnik najprej izbere tip postaje, nato klikne na zemljevid, da določi lokacijo in začasno doda postajo. Če želi postajo trajno shraniti, klikne nanjo in potrdi s klikom na gumb za shranjevanje v bazo. Če pa želi postajo odstraniti, klikne ustrezno možnost za izbris
+Uporabnik najprej izbere tip postaje, nato klikne na zemljevid, da določi lokacijo in začasno doda postajo. Če želi postajo trajno shraniti, klikne nanjo in potrdi s klikom na gumb za shranjevanje v bazo. Če pa želi postajo odstraniti, klikne ustrezno možnost za izbris.
 
 ---
 
@@ -132,11 +132,11 @@ Uporabnik dostopa do statističnega prikaza preko spletne aplikacije v zavihku S
 
 - tabeli s številom odzivov po postajah,
 - stolpčnem grafikonu, kjer so prikazane razlike med tipi enot,
-- krožnem grafikonu (pie chart) za pregled deležev po tipu enote
+- krožnem grafikonu (pie chart) za pregled deležev po tipu enote.
 
 ---
 
-## Prdlaganje optimalne postaje
+## Predlaganje optimalne postaje
 
 ### Namen implementacije
 
@@ -197,18 +197,18 @@ Uporabnik izbere opcijo "Generate" v meniju. V obrazec vnese število entitet te
 
 ---
 
-## Pridobivanje podatkov (screpanje)
+## Pridobivanje podatkov ("screpanje")
 
 ### Namen implementacije
 
-Sistem omogoča avtomatizirano zbiranje javno dostopnih podatkov iz različnih virov (t.i. "scrapanje") in njihovo shranjevanje v bazo podatkov preko splentega API-ja. Namen je obogatitev sistema z realističnimi in relevantnimi podatki brez ročnega vnosa, kar pospeši razvoj ter omogoča boljše testiranje in demonstracijo funkcionalnosti.
+Sistem omogoča avtomatizirano zbiranje javno dostopnih podatkov iz različnih virov (t.i. "scrapanje") in njihovo shranjevanje v bazo podatkov preko spletnega API-ja. Namen je obogatitev sistema z realističnimi in relevantnimi podatki brez ročnega vnosa, kar pospeši razvoj ter omogoča boljše testiranje in demonstracijo funkcionalnosti.
 
 ### Način implementacije
 
-Uporabnik vmesniku izbere tip podatkov, ki jih želi scrapati (npr. policijske postaje, bolnišnice, gasilske enote). Ob potrditvi sistem izvede naslednje korake:
+Uporabnik vmesniku izbere tip podatkov, ki jih želi "scrapati" (npr. policijske postaje, bolnišnice, gasilske enote). Ob potrditvi sistem izvede naslednje korake:
 
-1. Scrapanje vsebine – prek knjižnice skrape.it se pridobi HTML vsebina strani.
-2. Parsanje podatkov – iz HTML strukture se z uporabo CSS selektorjev izluščijo relevantni podatki (ime, naslov, mesto itd.).
+1. "Scrapanje" vsebine – prek knjižnice skrape.it se pridobi HTML vsebina strani.
+2. "Parsanje" podatkov – iz HTML strukture se z uporabo CSS selektorjev izluščijo relevantni podatki (ime, naslov, mesto itd.).
 3. Geolokacija – za vsako postajo se naslov pošlje API-ju za geolokacijo, ki vrne koordinate (lat/lng).
 4. Shranjevanje v bazo – s pomočjo POST zahtevkov se podatki (vključno s koordinatami in dodatnimi metapodatki) pošljejo na strežnik.
 5. Vizualna povratna informacija – uporabniku se prikaže status izvajanja in rezultat (uspešno / neuspešno).
