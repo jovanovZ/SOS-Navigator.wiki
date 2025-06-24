@@ -63,7 +63,6 @@ Namen funkcionalnosti je omogočiti uporabniku, da na zemljevidu označi lokacij
 ### Način implementacije
 
 Ko uporabnik na zemljevid doda nesrečo, se ta shrani v lokalni _state_ aplikacije (na primer s pomočjo `useState`). Nato aplikacija pošlje zahtevek na OpenStreetMaps API, ki kot odgovor vrne podatke o lokacijah posameznih točk poti. Te točke med seboj povežemo z uporabo knjižnic v React aplikaciji, da se prikaže simulirana pot od kraja nesreče do najbližje službe.
-.
 
 ### Način uporabe
 
