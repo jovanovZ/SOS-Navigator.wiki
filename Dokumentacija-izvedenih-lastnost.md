@@ -37,6 +37,8 @@ Strežnik preveri uporabniško ime, e-poštni naslov, in ustvari novega uporabni
 Uporabnik v stranskem meniju izbere možnost **Register**, izpolni zahtevana polja za registracijo in jo potrdi z gumbom **Register**.  
 Po registraciji sistem uporabnika preusmeri na stran za prijavo.
 
+![image](https://github.com/user-attachments/assets/63943cd3-9c96-4c32-8c5e-f137e66d0f7b)
+
 ---
 
 ## Dodajanje/Brisanje postaje
@@ -91,6 +93,8 @@ V podatkovno bazo se shranijo:
 
 Ko uporabnik zaključi ustvarjanje simulacije, klikne na gumb "SHRANI", s čimer zagotovi, da se vsi podatki o simulaciji trajno shranijo v podatkovno bazo in so mu na voljo za kasnejši vpogled ali izdelavo poročila.
 
+![image](https://github.com/user-attachments/assets/2fd7337a-dce8-4b85-b982-94d264650477)
+
 ---
 
 ## Urejanje profila
@@ -110,6 +114,8 @@ Uporabnik lahko ureja različne podatke na naslednje načine:
 ### Način uporabe
 
 Uporabnik na profilni strani izbere podatek, ki ga želi spremeniti. Po vnosu nove vrednosti spremembo potrdi s klikom na kljukico ali jo prekliče s klikom na križec. Če spreminja geslo, mora najprej vnesti trenutno geslo in nato dvakrat enako novo geslo ter potrditi spremembo, da se ta izvede.
+
+![image](https://github.com/user-attachments/assets/bacea514-6115-4b0b-8130-18b1a48bc1e3)
 
 ---
 
@@ -134,6 +140,8 @@ Uporabnik dostopa do statističnega prikaza preko spletne aplikacije v zavihku S
 - tabeli s številom odzivov po postajah,
 - stolpčnem grafikonu, kjer so prikazane razlike med tipi enot,
 - krožnem grafikonu (pie chart) za pregled deležev po tipu enote.
+
+![image](https://github.com/user-attachments/assets/fdd2cc9f-6f2c-4067-a4c6-5f5e91afe454)
 
 ---
 
@@ -171,6 +179,8 @@ Ob kliku na gumb "SUBMIT" sistem samodejno:
 - V primerih, kjer je dostopni čas daljši od 30 minut, izračuna optimalno točko na poti in predlaga novo postajo.
 
 Sistem tako omogoča dinamično in podatkovno podprto načrtovanje infrastrukture glede na dejanske razmere. Uporabniku se na zemljevidu prikažejo predlagane nove postaje, ki jih lahko uporabi za obdrži ali pa ob kliku na njih izbriše.
+
+![image](https://github.com/user-attachments/assets/dd27f34e-79e9-4677-ac83-1fff49316b98)
 
 ---
 
