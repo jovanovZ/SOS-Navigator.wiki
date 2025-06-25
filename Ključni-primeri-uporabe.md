@@ -12,6 +12,11 @@ Uporabnik želi ustvariti račun ali se prijaviti v aplikacijo.
 
 **Rezultat:**  
 Uporabnik je preusmerjen na domačo stran aplikacije ob uspešni prijavi ali registraciji.
+![image](https://github.com/user-attachments/assets/438e487a-c927-4104-ab17-b175aacf3a4d)
+  
+  
+![image](https://github.com/user-attachments/assets/63943cd3-9c96-4c32-8c5e-f137e66d0f7b)
+
 
 ---
 
@@ -43,6 +48,8 @@ Uporabnik želi shraniti ustvarjeno simulacijo.
 **Rezultat:**  
 Simulacija je shranjena v bazi, uporabnik ima na voljo poročilo v PDF obliki.
 
+![image](https://github.com/user-attachments/assets/2fd7337a-dce8-4b85-b982-94d264650477)
+
 ---
 
 ## 4. Urejanje profila
@@ -57,6 +64,8 @@ Uporabnik želi spremeniti svoje osebne podatke (ime, e-mail, geslo, profilno sl
 
 **Rezultat:**  
 Osebni podatki uporabnika so uspešno posodobljeni.
+
+![image](https://github.com/user-attachments/assets/bacea514-6115-4b0b-8130-18b1a48bc1e3)
 
 ---
 
@@ -73,3 +82,6 @@ Uporabnik želi ustvariti simulacijo za pomoč pri načrtovanju lokacije nove po
 
 **Rezultat:**  
 Na zemljevidu so prikazane optimalne lokacije novih postaj glede na izbrano območje.
+
+![image](https://github.com/user-attachments/assets/dd27f34e-79e9-4677-ac83-1fff49316b98)
+
