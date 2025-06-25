@@ -16,7 +16,6 @@ Strežnik preveri ustreznost podatkov s podatki v MongoDB. Če so podatki pravil
 Uporabnik izbere možnost **Login** v stranskem meniju. Nato vnese uporabniško ime, geslo in klikne na gumb **Login**.  
 Če je prijava uspešna, je uporabnik samodejno preusmerjen na domačo stran aplikacije.
 
-![image](https://github.com/user-attachments/assets/438e487a-c927-4104-ab17-b175aacf3a4d)
 
 ---
 
@@ -37,7 +36,6 @@ Strežnik preveri uporabniško ime, e-poštni naslov, in ustvari novega uporabni
 Uporabnik v stranskem meniju izbere možnost **Register**, izpolni zahtevana polja za registracijo in jo potrdi z gumbom **Register**.  
 Po registraciji sistem uporabnika preusmeri na stran za prijavo.
 
-![image](https://github.com/user-attachments/assets/63943cd3-9c96-4c32-8c5e-f137e66d0f7b)
 
 ---
 
@@ -93,7 +91,6 @@ V podatkovno bazo se shranijo:
 
 Ko uporabnik zaključi ustvarjanje simulacije, klikne na gumb "SHRANI", s čimer zagotovi, da se vsi podatki o simulaciji trajno shranijo v podatkovno bazo in so mu na voljo za kasnejši vpogled ali izdelavo poročila.
 
-![image](https://github.com/user-attachments/assets/2fd7337a-dce8-4b85-b982-94d264650477)
 
 ---
 
@@ -114,8 +111,6 @@ Uporabnik lahko ureja različne podatke na naslednje načine:
 ### Način uporabe
 
 Uporabnik na profilni strani izbere podatek, ki ga želi spremeniti. Po vnosu nove vrednosti spremembo potrdi s klikom na kljukico ali jo prekliče s klikom na križec. Če spreminja geslo, mora najprej vnesti trenutno geslo in nato dvakrat enako novo geslo ter potrditi spremembo, da se ta izvede.
-
-![image](https://github.com/user-attachments/assets/bacea514-6115-4b0b-8130-18b1a48bc1e3)
 
 ---
 
@@ -180,7 +175,6 @@ Ob kliku na gumb "SUBMIT" sistem samodejno:
 
 Sistem tako omogoča dinamično in podatkovno podprto načrtovanje infrastrukture glede na dejanske razmere. Uporabniku se na zemljevidu prikažejo predlagane nove postaje, ki jih lahko uporabi za obdrži ali pa ob kliku na njih izbriše.
 
-![image](https://github.com/user-attachments/assets/dd27f34e-79e9-4677-ac83-1fff49316b98)
 
 ---
 
