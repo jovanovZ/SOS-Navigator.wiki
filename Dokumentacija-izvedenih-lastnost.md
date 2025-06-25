@@ -206,6 +206,8 @@ V primeru uspeha aplikacija prikaže obvestilo o uspešnem generiranju, v naspro
 
 Uporabnik izbere opcijo "Generate" v meniju. V obrazec vnese število entitet ter dodatne nastavitve, nato klikne gumb "Generate". Aplikacija samodejno izvede vse zahtevane operacije v ozadju. Na koncu se uporabniku prikaže potrditveno sporočilo ali sporočilo o napaki.
 
+![image](https://github.com/user-attachments/assets/fa1c8ddf-ea8c-4653-9a5a-db612a28760a)
+
 ---
 
 ## Pridobivanje podatkov ("screpanje")
@@ -236,6 +238,8 @@ Uporabnik vmesniku izbere tip podatkov, ki jih želi "scrapati" (npr. policijske
 | Gasilske postaje   | [http://zspg112.si/gasilske-enote/](http://zspg112.si/gasilske-enote/)                                                                                                                                                                                                             |
 | Bolnišnice         | [https://www.gov.uk/government/publications/slovenia-list-of-medical-facilities/list-of-medical-facilities-and-practitioners-in-slovenia](https://www.gov.uk/government/publications/slovenia-list-of-medical-facilities/list-of-medical-facilities-and-practitioners-in-slovenia) |
 
+![image](https://github.com/user-attachments/assets/c16a3e03-e449-4819-9767-a82943b6ff7b)
+
 ---
 
 ## Pregled in urejanje podatkov
@@ -260,3 +264,6 @@ V primeru brisanja se izvede HTTP DELETE zahtevek, po katerem se entiteta odstra
 Uporabnik v vmesniku izbere podatkovno entiteto, ki jo želi pregledati ali urejati. Ob kliku na gumb "Edit" se omogoči vnos podatkov, ki jih je nato mogoče potrditi s klikom na "Save". V primeru napačnih ali nepopolnih vnosov aplikacija izpiše opozorilo.
 
 Če uporabnik izbere možnost "Delete", se entiteta izbriše iz sistema, pri čemer se uporabniku prikaže potrditev ali morebitno opozorilo o napaki. Celoten proces poteka brez potrebe po osvežitvi strani in omogoča takojšen odziv aplikacije na spremembe.
+
+![image](https://github.com/user-attachments/assets/dc9f8b22-a0d7-41b1-9306-51eb559d6ad9)
+
